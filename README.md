@@ -1,4 +1,4 @@
-# Ransomware Simulation Project (Educational Case Study)
+# Ransomware Simulation Project (For Education Purpose Only)
 
 This project is an educational simulation designed for cybersecurity analysis and awareness. It demonstrates how ransomware-style software behaves in a controlled environment.
 
